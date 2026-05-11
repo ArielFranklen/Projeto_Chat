@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+   background:radial-gradient(circle at top, #9d4edd 0%,
+   #7b2ff7 35%, #5a189a 70%, #3c096c 100%);
+    color: white;
+}
+
+.navbar{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 15px;
+}
+
+.navbar-brand{
+    color: white !important;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link{
+    color: #f5e9ff !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #ffb3ff !important;
+    transform: translateY(-2px);
+}
+
+h1{
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow:
+    0 0 15px rgba(255,255,255,0.25);
+}
+
+h3{
+    width: 85%;
+    margin: 40px auto 20px auto;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #f5d9ff;
+}
+
+ul li{
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    transition: 0.3s;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+ul li:hover{
+    transform: translateX(8px);
+    background:
+    linear-gradient(90deg, rgba(217,70,239,0.3), rgba(147,51,234,0.3));
+    box-shadow:
+    0 0 15px rgba(217,70,239,0.3);
+}
+
+footer{
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    color: #f3e8ff;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.logo{
+     width: 120px;
+}
+
+.ifrn-footer{    
+    display: flex;    
+    align-items: center;    
+    justify-content: center;    
+    gap: 15px;    
+    margin-bottom: 15px;
+}
+
+.logo-ifrn{    
+    width: 140px;    
+    height: auto;
+}
+
+.ifrn-footer h3{    
+    margin: 0;    
+    font-size: 20px; 
+    color: white;
+    font-weight: normal;
+}

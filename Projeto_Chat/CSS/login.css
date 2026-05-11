@@ -1,0 +1,137 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #7b2ff7, #5f0fd1, #3b0764);
+    min-height: 100vh;
+    color: white;
+}
+
+.navbar{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-brand{
+    color: white !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-link{
+    color: #f3e8ff !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #ffb6ff !important;
+    transform: translateY(-2px);
+}
+
+header{
+    text-align: center;
+    margin-top: 40px;
+}
+
+header h1{
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+#login{
+    width: 350px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.3),
+    inset 0 0 10px rgba(255,255,255,0.1);
+    text-align: center;
+}
+
+/* TÍTULO */
+
+#login h2{
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #fff;
+    font-weight: bold;
+}
+
+#login input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+#login input::placeholder{
+    color: #e9d5ff;
+}
+
+#login input:focus{
+    background: rgba(255,255,255,0.18);
+    box-shadow: 0 0 12px #d946ef;
+}
+
+#login button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #d946ef, #9333ea);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login button:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(217,70,239,0.7);
+}
+
+footer{
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.05);
+    color: #f3e8ff;
+}
+
+.logo{
+     width: 120px;   
+}
+
+.ifrn-footer{    
+    display: flex;    
+    align-items: center;    
+    justify-content: center;    
+    gap: 15px;    
+    margin-bottom: 15px;
+}
+
+.logo-ifrn{    
+    width: 140px;    
+    height: auto;
+}
+
+.ifrn-footer h3{    
+    margin: 0;    
+    font-size: 20px; 
+    color: white;
+    font-weight: normal;
+}

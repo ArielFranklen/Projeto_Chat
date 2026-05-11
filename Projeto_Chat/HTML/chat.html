@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat</title>
+    <script src="../JS/chat.js"></script>
+    <link rel="stylesheet" href="../CSS/chat.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="../IMG/logo.png" alt="Logo" class="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="devs.html">Desenvolvedores</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ref.html">Referências</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Chat</h1>
+    </header>
+
+    <div id="chat">
+        <select name="" id="sala" onchange="carregarOchat()">
+            <option value="0">Chat 1</option>
+            <option value="1">Chat 2</option>
+        </select>
+
+        <div id="mensagem"></div>
+
+        <div class="area-enviar">
+            <input type="text" id="msg" placeholder="Digite a mensagem">
+            <button class="btn-enviar" onclick="enviar()">➤</button>
+        </div>
+
+        <button onclick="sair()">Sair</button>
+
+    </div>
+
+</body>
+
+</html>
